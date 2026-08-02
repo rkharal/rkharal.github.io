@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rosina Kharal | Compute-Efficiency Research Scientist</title>
+  <meta name="description" content="Rosina Kharal is a research scientist and compute-efficiency visionary focused on high-performance machine learning, GPU systems, and efficient large language model deployment.">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar__container">
+      <a href="/" id="navbar__logo">Home</a>
+      <div class="navbar__toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+      <ul class="navbar__menu">
+        <li class="navbar__item">
+          <a href="/Education.html" class="navbar__links">Education</a>
+        </li>
+        <li class="navbar__item">
+          <a href="/Work.html" class="navbar__links">Work Experience</a>
+        </li>
+        <li class="navbar__item">
+          <a href="/Volunteer.html" class="navbar__links">Volunteer Work</a>
+        </li>
+        <li class="navbar__item">
+          <a href="/pub.html" class="navbar__links">Publications</a>
+        </li>
+        <li class="navbar__item">
+          <a href="/Teaching.html" class="navbar__links">Teaching</a>
+        </li>
+        <li class="navbar__item">
+          <a
+            href="/researchsummary.html"
+            class="navbar__links"
+          >Research Statement</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="main__container">
+      <div class="main__content">
+        <p class="main__eyebrow">Research Scientist &amp; Compute-Efficiency Visionary</p>
+        <h1>Rosina Kharal</h1>
+        <p class="main__summary">
+          I am interested in senior research and high-performance engineering positions at the
+          intersection of computer architecture, empirical systems research, and the efficient
+          execution of modern machine-learning workloads.
+        </p>
+
+        <ul class="main__highlights" aria-label="Compute efficiency and AI systems highlights">
+          <li>
+            Research scientist focused on high-performance machine learning, large language model
+            deployment, and scalable AI systems.
+          </li>
+          <li>
+            Compute-efficiency visionary energized by finding where performance is won or lost
+            across the hardware-software stack.
+          </li>
+          <li>
+            Expertise spans data movement, memory layout, cache behavior, kernel execution,
+            synchronization, batching, and CPU-GPU interaction.
+          </li>
+          <li>
+            Specialize in translating hidden bottlenecks into measurable improvements in training
+            throughput, inference latency, memory efficiency, and hardware utilization.
+          </li>
+          <li>
+            Doctoral research in GPU benchmarking, indexing, retrieval, update-intensive workloads,
+            accelerated data structures, and large-scale experimental evaluation.
+          </li>
+          <li>
+            Goal: design and lead AI systems that extract maximum value from modern compute
+            infrastructure while delivering higher throughput and lower latency.
+          </li>
+        </ul>
+
+        <div class="main__actions" aria-label="Professional links">
+          <a class="main__button main__button--primary"
+            href="https://drive.google.com/file/d/1Oyj4LRYCgX4Mg4SRXkzxGAp7qacVGvAX/view?usp=sharing"
+            target="_blank" rel="noopener noreferrer">View CV</a>
+          <a class="main__button" href="/pub.html">Publications</a>
+          <a class="main__button" href="https://github.com/rkharal/FliX-Full"
+            target="_blank" rel="noopener noreferrer">FliX on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
